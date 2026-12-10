@@ -1,14 +1,15 @@
 {
   "name": "playwrighte2e",
   "version": "1.0.0",
-  "description": "",
+  "description": "playwright e2e tests with AI capabilities",
   "license": "ISC",
-  "author": "",
+  "author": "Devam",
   "type": "commonjs",
   "main": "index.js",
-  "scripts": {},
-  "devDependencies": {
-    "@playwright/test": "^1.65.2",
-    "@types/node": "^26.6.11"
+  "scripts": {
+    "demo:firefox": "npx playwright test tests/demo/first-test.spec.ts --project=firefox --headed",
+    "login": "npx playwright test tests/functional/login.spec.ts --headed",
+    "appointment:webkit": "npx playwright test tests/functional/appointment.spec.ts --project=webkit --headed",
+    "inventory:chromium": "npx playwright test tests/functional/inventory.spec.ts --project=chromium --headed"
   }
 }
